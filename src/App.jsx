@@ -1,11 +1,11 @@
-import { BrowserRouter } from "react-router-dom";
+import { HashRouter  } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import AppRoutes from "./Routes";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter >
 
       <Header />
 
@@ -13,7 +13,7 @@ function App() {
 
       <Footer />
 
-    </BrowserRouter>
+    </HashRouter >
   );
 }
 
