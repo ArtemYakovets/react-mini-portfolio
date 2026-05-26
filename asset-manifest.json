@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-mini-portfolio/static/css/main.b965a784.css",
+    "main.js": "/react-mini-portfolio/static/js/main.d75e5daa.js",
+    "index.html": "/react-mini-portfolio/index.html",
+    "main.b965a784.css.map": "/react-mini-portfolio/static/css/main.b965a784.css.map",
+    "main.d75e5daa.js.map": "/react-mini-portfolio/static/js/main.d75e5daa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b965a784.css",
+    "static/js/main.d75e5daa.js"
+  ]
+}
